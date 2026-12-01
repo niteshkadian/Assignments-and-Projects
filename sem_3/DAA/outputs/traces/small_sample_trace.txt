@@ -1,0 +1,84 @@
+==============================================================================
+MINI-COURIER PLANNER — INTEGRATED DAA EXECUTION TRACE
+Dataset: Gurugram Small Sample (Hand-Traceable) | Depot: Hub_Depot | Truck Capacity: 20 kg
+Sort Algorithm: merge | TSP Mode: nearest_neighbor
+==============================================================================
+
+--- Phase 2A: Sorted Parcels (Urgency & Deadline) (8 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P01    Cyber_Hub           1       2h       6      95 Medical Lab Kit
+P06    Sohna_Rd            1       2h       2      35 Express Pharma
+P03    Golf_Course         1       3h       5      75 Server SSD
+P02    Sector_14           2       4h       4      60 Legal Documents
+P05    Sector_56           2       6h       7      85 Office Printer
+P04    MG_Road             3       5h       3      45 Retail Electronics
+P08    Sector_14           3       7h       5      50 Apparel Box
+P07    Cyber_Hub           4       8h       8      70 Bulk Stationery
+
+--- Phase 2B: 0/1 Knapsack DP Table (rows = items 0..n, cols = capacity 0..W) ---
+Item       |   0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20
+------------------------------------------------------------------------------------------------
+0 (none)   |   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+P01(w=6)   |   0   0   0   0   0   0  95  95  95  95  95  95  95  95  95  95  95  95  95  95  95
+P06(w=2)   |   0   0  35  35  35  35  95  95 130 130 130 130 130 130 130 130 130 130 130 130 130
+P03(w=5)   |   0   0  35  35  35  75  95 110 130 130 130 170 170 205 205 205 205 205 205 205 205
+P02(w=4)   |   0   0  35  35  60  75  95 110 130 135 155 170 190 205 205 230 230 265 265 265 265
+P05(w=7)   |   0   0  35  35  60  75  95 110 130 135 155 170 190 205 205 230 230 265 265 275 290
+P04(w=3)   |   0   0  35  45  60  80  95 110 130 140 155 175 190 205 215 235 250 265 275 275 310
+P08(w=5)   |   0   0  35  45  60  80  95 110 130 140 155 175 190 205 215 235 250 265 275 275 310
+P07(w=8)   |   0   0  35  45  60  80  95 110 130 140 155 175 190 205 215 235 250 265 275 275 310
+
+--- Phase 2B: Optimal Packed Parcels (0/1 Knapsack DP) (5 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P01    Cyber_Hub           1       2h       6      95 Medical Lab Kit
+P06    Sohna_Rd            1       2h       2      35 Express Pharma
+P03    Golf_Course         1       3h       5      75 Server SSD
+P02    Sector_14           2       4h       4      60 Legal Documents
+P04    MG_Road             3       5h       3      45 Retail Electronics
+
+--- Deferred Parcels (Next Trip) (3 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P05    Sector_56           2       6h       7      85 Office Printer
+P08    Sector_14           3       7h       5      50 Apparel Box
+P07    Cyber_Hub           4       8h       8      70 Bulk Stationery
+
+Packing Summary: Weight = 20/20 kg (100.00% utilized) | Total Value = 310
+
+--- Phase 3A: Dijkstra Shortest-Path Distance Matrix (km) ---
+From \ To       Hub_Depot    Cyber_Hub     Sohna_Rd  Golf_Course    Sector_14      MG_Road
+------------------------------------------------------------------------------------------
+Hub_Depot            0.00        15.00         4.00        10.00         7.00        11.50
+Cyber_Hub           15.00         0.00        12.50         6.50         8.00         3.50
+Sohna_Rd             4.00        12.50         0.00         6.00         5.00         9.50
+Golf_Course         10.00         6.50         6.00         0.00         9.50         5.00
+Sector_14            7.00         8.00         5.00         9.50         0.00         4.50
+MG_Road             11.50         3.50         9.50         5.00         4.50         0.00
+
+--- Phase 3B: Ordered Delivery Route (Nearest-Neighbor TSP) ---
+Stop Sequence      : Hub_Depot -> Sohna_Rd -> Sector_14 -> MG_Road -> Cyber_Hub -> Golf_Course -> Hub_Depot
+Full Road Traversal: Hub_Depot -> Sohna_Rd -> Sector_14 -> MG_Road -> Cyber_Hub -> Golf_Course -> Sohna_Rd -> Hub_Depot
+
+Leg-by-Leg Breakdown:
+  Leg 01: Hub_Depot -> Sohna_Rd | 4.00 km | Path: Hub_Depot -> Sohna_Rd
+  Leg 02: Sohna_Rd -> Sector_14 | 5.00 km | Path: Sohna_Rd -> Sector_14
+  Leg 03: Sector_14 -> MG_Road | 4.50 km | Path: Sector_14 -> MG_Road
+  Leg 04: MG_Road -> Cyber_Hub | 3.50 km | Path: MG_Road -> Cyber_Hub
+  Leg 05: Cyber_Hub -> Golf_Course | 6.50 km | Path: Cyber_Hub -> Golf_Course
+  Leg 06: Golf_Course -> Hub_Depot | 10.00 km | Path: Golf_Course -> Sohna_Rd -> Hub_Depot
+
+Total Tour Distance: 33.50 km
+
+--- Phase 4 Route Comparison ---
+Nearest-Neighbor TSP : 33.50 km
+NN + 2-Opt Local Srch: 31.50 km (Hub_Depot -> Sohna_Rd -> Golf_Course -> Cyber_Hub -> MG_Road -> Sector_14 -> Hub_Depot)
+Held-Karp Exact TSP  : 31.50 km (Hub_Depot -> Sohna_Rd -> Golf_Course -> Cyber_Hub -> MG_Road -> Sector_14 -> Hub_Depot) [NN/Exact ratio = 1.063x]
+
+--- Phase 4: Execution Runtime Breakdown ---
+  Sorting (merge     ):   0.0142 ms
+  0/1 Knapsack DP     :   0.0155 ms
+  Dijkstra + TSP      :   0.0566 ms
+  Total End-to-End    :   0.0985 ms
+==============================================================================

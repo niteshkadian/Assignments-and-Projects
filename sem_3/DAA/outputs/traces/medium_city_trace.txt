@@ -1,0 +1,99 @@
+==============================================================================
+MINI-COURIER PLANNER — INTEGRATED DAA EXECUTION TRACE
+Dataset: Gurugram NCR Medium City | Depot: Hub_Depot | Truck Capacity: 45 kg
+Sort Algorithm: merge | TSP Mode: nearest_neighbor
+==============================================================================
+
+--- Phase 2A: Sorted Parcels (Urgency & Deadline) (18 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P01    Cyber_Hub           1       2h       7     120 Firewall Appliance
+P03    KRMU_Campus         1       2h       4      85 Lab Microcontrollers
+P02    Udyog_Vihar         1       3h       5      95 Auth Hardware Tokens
+P05    MG_Road             2       3h       3      65 POS Terminal
+P16    MG_Road             2       3h       2      40 Sim Cards Batch
+P04    Sector_14           2       4h       6      88 Exam Papers Sealed
+P07    Sector_56           2       4h       5      72 Cold-Chain Medicine
+P06    Golf_Course         2       5h       8     105 Workstation GPU
+P10    Badshahpur          3       4h       3      45 Spare Router
+P09    Rajiv_Chowk         3       5h       6      70 Court Case Files
+P17    KRMU_Campus         3       6h       5      64 Reference Textbooks
+P08    IFFCO_Chowk         3       6h       4      60 Network Switch
+P11    Sohna_Rd            3       7h       7      78 UPS Battery Pack
+P12    Cyber_Hub           4       8h       9      92 Rack Cables
+P14    Golf_Course         4       8h       6      58 Smart Displays
+P13    Sector_14           4       9h       5      52 Office Supplies
+P15    Udyog_Vihar         5      10h       4      48 Packaging Cartons
+P18    Sector_56           5      11h       6      54 Home Appliances
+
+--- Phase 2B: Optimal Packed Parcels (0/1 Knapsack DP) (10 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P01    Cyber_Hub           1       2h       7     120 Firewall Appliance
+P03    KRMU_Campus         1       2h       4      85 Lab Microcontrollers
+P02    Udyog_Vihar         1       3h       5      95 Auth Hardware Tokens
+P05    MG_Road             2       3h       3      65 POS Terminal
+P16    MG_Road             2       3h       2      40 Sim Cards Batch
+P04    Sector_14           2       4h       6      88 Exam Papers Sealed
+P07    Sector_56           2       4h       5      72 Cold-Chain Medicine
+P10    Badshahpur          3       4h       3      45 Spare Router
+P09    Rajiv_Chowk         3       5h       6      70 Court Case Files
+P08    IFFCO_Chowk         3       6h       4      60 Network Switch
+
+--- Deferred Parcels (Next Trip) (8 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P06    Golf_Course         2       5h       8     105 Workstation GPU
+P17    KRMU_Campus         3       6h       5      64 Reference Textbooks
+P11    Sohna_Rd            3       7h       7      78 UPS Battery Pack
+P12    Cyber_Hub           4       8h       9      92 Rack Cables
+P14    Golf_Course         4       8h       6      58 Smart Displays
+P13    Sector_14           4       9h       5      52 Office Supplies
+P15    Udyog_Vihar         5      10h       4      48 Packaging Cartons
+P18    Sector_56           5      11h       6      54 Home Appliances
+
+Packing Summary: Weight = 45/45 kg (100.00% utilized) | Total Value = 740
+
+--- Phase 3A: Dijkstra Shortest-Path Distance Matrix (km) ---
+From \ To       Hub_Depot    Cyber_Hub  KRMU_Campus  Udyog_Vihar      MG_Road    Sector_14    Sector_56   Badshahpur  Rajiv_Chowk  IFFCO_Chowk
+----------------------------------------------------------------------------------------------------------------------------------------------
+Hub_Depot            0.00        23.50         6.50        24.70        20.30        17.70         9.80         4.20        13.20        19.90
+Cyber_Hub           23.50         0.00        28.70         5.20         4.30        11.60        13.70        23.20        14.20         7.50
+KRMU_Campus          6.50        28.70         0.00        26.00        24.40        19.00        15.70         5.50        14.50        21.20
+Udyog_Vihar         24.70         5.20        26.00         0.00         9.20         7.00        18.90        20.50        11.50         6.00
+MG_Road             20.30         4.30        24.40         9.20         0.00         7.30        10.50        18.90         9.90         3.20
+Sector_14           17.70        11.60        19.00         7.00         7.30         0.00        17.80        13.50         4.50         4.10
+Sector_56            9.80        13.70        15.70        18.90        10.50        17.80         0.00        10.20        13.30        13.70
+Badshahpur           4.20        23.20         5.50        20.50        18.90        13.50        10.20         0.00         9.00        15.70
+Rajiv_Chowk         13.20        14.20        14.50        11.50         9.90         4.50        13.30         9.00         0.00         6.70
+IFFCO_Chowk         19.90         7.50        21.20         6.00         3.20         4.10        13.70        15.70         6.70         0.00
+
+--- Phase 3B: Ordered Delivery Route (Nearest-Neighbor TSP) ---
+Stop Sequence      : Hub_Depot -> Badshahpur -> KRMU_Campus -> Rajiv_Chowk -> Sector_14 -> IFFCO_Chowk -> MG_Road -> Cyber_Hub -> Udyog_Vihar -> Sector_56 -> Hub_Depot
+Full Road Traversal: Hub_Depot -> Badshahpur -> KRMU_Campus -> Badshahpur -> Sohna_Rd -> Rajiv_Chowk -> Sector_14 -> IFFCO_Chowk -> MG_Road -> Cyber_Hub -> Udyog_Vihar -> Cyber_Hub -> Golf_Course -> Sector_56 -> Hub_Depot
+
+Leg-by-Leg Breakdown:
+  Leg 01: Hub_Depot -> Badshahpur | 4.20 km | Path: Hub_Depot -> Badshahpur
+  Leg 02: Badshahpur -> KRMU_Campus | 5.50 km | Path: Badshahpur -> KRMU_Campus
+  Leg 03: KRMU_Campus -> Rajiv_Chowk | 14.50 km | Path: KRMU_Campus -> Badshahpur -> Sohna_Rd -> Rajiv_Chowk
+  Leg 04: Rajiv_Chowk -> Sector_14 | 4.50 km | Path: Rajiv_Chowk -> Sector_14
+  Leg 05: Sector_14 -> IFFCO_Chowk | 4.10 km | Path: Sector_14 -> IFFCO_Chowk
+  Leg 06: IFFCO_Chowk -> MG_Road | 3.20 km | Path: IFFCO_Chowk -> MG_Road
+  Leg 07: MG_Road -> Cyber_Hub | 4.30 km | Path: MG_Road -> Cyber_Hub
+  Leg 08: Cyber_Hub -> Udyog_Vihar | 5.20 km | Path: Cyber_Hub -> Udyog_Vihar
+  Leg 09: Udyog_Vihar -> Sector_56 | 18.90 km | Path: Udyog_Vihar -> Cyber_Hub -> Golf_Course -> Sector_56
+  Leg 10: Sector_56 -> Hub_Depot | 9.80 km | Path: Sector_56 -> Hub_Depot
+
+Total Tour Distance: 74.20 km
+
+--- Phase 4 Route Comparison ---
+Nearest-Neighbor TSP : 74.20 km
+NN + 2-Opt Local Srch: 68.70 km (Hub_Depot -> KRMU_Campus -> Badshahpur -> Rajiv_Chowk -> Sector_14 -> Udyog_Vihar -> Cyber_Hub -> MG_Road -> IFFCO_Chowk -> Sector_56 -> Hub_Depot)
+Held-Karp Exact TSP  : 65.40 km (Hub_Depot -> Sector_56 -> MG_Road -> Cyber_Hub -> Udyog_Vihar -> IFFCO_Chowk -> Sector_14 -> Rajiv_Chowk -> Badshahpur -> KRMU_Campus -> Hub_Depot) [NN/Exact ratio = 1.135x]
+
+--- Phase 4: Execution Runtime Breakdown ---
+  Sorting (merge     ):   0.0143 ms
+  0/1 Knapsack DP     :   0.0331 ms
+  Dijkstra + TSP      :   0.0905 ms
+  Total End-to-End    :   0.1461 ms
+==============================================================================

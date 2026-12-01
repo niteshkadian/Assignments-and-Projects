@@ -1,0 +1,9 @@
+[project]
+name = "mini-courier-planner"
+version = "1.0.0"
+description = "DAA Capstone Assignment: Mini-Courier Planner (ETCCDA302)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

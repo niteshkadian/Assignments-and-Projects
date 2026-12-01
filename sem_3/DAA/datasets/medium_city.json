@@ -1,0 +1,63 @@
+{
+  "name": "Gurugram NCR Medium City",
+  "depot": "Hub_Depot",
+  "capacity": 45,
+  "graph": {
+    "directed": false,
+    "nodes": [
+      {"id": "Hub_Depot", "coord": [10.0, 2.0]},
+      {"id": "KRMU_Campus", "coord": [4.0, 1.0]},
+      {"id": "Badshahpur", "coord": [8.0, 5.0]},
+      {"id": "Sohna_Rd", "coord": [10.0, 8.0]},
+      {"id": "Rajiv_Chowk", "coord": [9.0, 13.0]},
+      {"id": "Sector_14", "coord": [11.0, 17.0]},
+      {"id": "IFFCO_Chowk", "coord": [15.0, 16.0]},
+      {"id": "MG_Road", "coord": [18.0, 17.0]},
+      {"id": "Cyber_Hub", "coord": [21.0, 20.0]},
+      {"id": "Golf_Course", "coord": [19.0, 12.0]},
+      {"id": "Sector_56", "coord": [18.0, 7.0]},
+      {"id": "Udyog_Vihar", "coord": [16.0, 22.0]}
+    ],
+    "edges": [
+      {"u": "Hub_Depot", "v": "KRMU_Campus", "weight": 6.5},
+      {"u": "Hub_Depot", "v": "Badshahpur", "weight": 4.2},
+      {"u": "Hub_Depot", "v": "Sector_56", "weight": 9.8},
+      {"u": "KRMU_Campus", "v": "Badshahpur", "weight": 5.5},
+      {"u": "Badshahpur", "v": "Sohna_Rd", "weight": 3.8},
+      {"u": "Sohna_Rd", "v": "Rajiv_Chowk", "weight": 5.2},
+      {"u": "Sohna_Rd", "v": "Sector_56", "weight": 8.1},
+      {"u": "Rajiv_Chowk", "v": "Sector_14", "weight": 4.5},
+      {"u": "Rajiv_Chowk", "v": "IFFCO_Chowk", "weight": 6.7},
+      {"u": "Sector_14", "v": "IFFCO_Chowk", "weight": 4.1},
+      {"u": "Sector_14", "v": "Udyog_Vihar", "weight": 7.0},
+      {"u": "IFFCO_Chowk", "v": "MG_Road", "weight": 3.2},
+      {"u": "IFFCO_Chowk", "v": "Udyog_Vihar", "weight": 6.0},
+      {"u": "MG_Road", "v": "Cyber_Hub", "weight": 4.3},
+      {"u": "MG_Road", "v": "Golf_Course", "weight": 5.4},
+      {"u": "Udyog_Vihar", "v": "Cyber_Hub", "weight": 5.2},
+      {"u": "Cyber_Hub", "v": "Golf_Course", "weight": 8.6},
+      {"u": "Golf_Course", "v": "Sector_56", "weight": 5.1},
+      {"u": "Badshahpur", "v": "Sector_56", "weight": 10.2}
+    ]
+  },
+  "parcels": [
+    {"parcel_id": "P01", "destination": "Cyber_Hub", "weight": 7, "value": 120, "deadline": 2, "priority": 1, "description": "Firewall Appliance"},
+    {"parcel_id": "P02", "destination": "Udyog_Vihar", "weight": 5, "value": 95, "deadline": 3, "priority": 1, "description": "Auth Hardware Tokens"},
+    {"parcel_id": "P03", "destination": "KRMU_Campus", "weight": 4, "value": 85, "deadline": 2, "priority": 1, "description": "Lab Microcontrollers"},
+    {"parcel_id": "P04", "destination": "Sector_14", "weight": 6, "value": 88, "deadline": 4, "priority": 2, "description": "Exam Papers Sealed"},
+    {"parcel_id": "P05", "destination": "MG_Road", "weight": 3, "value": 65, "deadline": 3, "priority": 2, "description": "POS Terminal"},
+    {"parcel_id": "P06", "destination": "Golf_Course", "weight": 8, "value": 105, "deadline": 5, "priority": 2, "description": "Workstation GPU"},
+    {"parcel_id": "P07", "destination": "Sector_56", "weight": 5, "value": 72, "deadline": 4, "priority": 2, "description": "Cold-Chain Medicine"},
+    {"parcel_id": "P08", "destination": "IFFCO_Chowk", "weight": 4, "value": 60, "deadline": 6, "priority": 3, "description": "Network Switch"},
+    {"parcel_id": "P09", "destination": "Rajiv_Chowk", "weight": 6, "value": 70, "deadline": 5, "priority": 3, "description": "Court Case Files"},
+    {"parcel_id": "P10", "destination": "Badshahpur", "weight": 3, "value": 45, "deadline": 4, "priority": 3, "description": "Spare Router"},
+    {"parcel_id": "P11", "destination": "Sohna_Rd", "weight": 7, "value": 78, "deadline": 7, "priority": 3, "description": "UPS Battery Pack"},
+    {"parcel_id": "P12", "destination": "Cyber_Hub", "weight": 9, "value": 92, "deadline": 8, "priority": 4, "description": "Rack Cables"},
+    {"parcel_id": "P13", "destination": "Sector_14", "weight": 5, "value": 52, "deadline": 9, "priority": 4, "description": "Office Supplies"},
+    {"parcel_id": "P14", "destination": "Golf_Course", "weight": 6, "value": 58, "deadline": 8, "priority": 4, "description": "Smart Displays"},
+    {"parcel_id": "P15", "destination": "Udyog_Vihar", "weight": 4, "value": 48, "deadline": 10, "priority": 5, "description": "Packaging Cartons"},
+    {"parcel_id": "P16", "destination": "MG_Road", "weight": 2, "value": 40, "deadline": 3, "priority": 2, "description": "Sim Cards Batch"},
+    {"parcel_id": "P17", "destination": "KRMU_Campus", "weight": 5, "value": 64, "deadline": 6, "priority": 3, "description": "Reference Textbooks"},
+    {"parcel_id": "P18", "destination": "Sector_56", "weight": 6, "value": 54, "deadline": 11, "priority": 5, "description": "Home Appliances"}
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "sorting": [
+    {
+      "n": 50,
+      "insertion_ms": 0.0245,
+      "quick_ms": 0.0288,
+      "merge_ms": 0.0246,
+      "timsort_ms": 0.0051
+    },
+    {
+      "n": 100,
+      "insertion_ms": 0.0826,
+      "quick_ms": 0.0573,
+      "merge_ms": 0.0524,
+      "timsort_ms": 0.011
+    },
+    {
+      "n": 250,
+      "insertion_ms": 0.4834,
+      "quick_ms": 0.1358,
+      "merge_ms": 0.1322,
+      "timsort_ms": 0.0271
+    },
+    {
+      "n": 500,
+      "insertion_ms": 2.0307,
+      "quick_ms": 0.3296,
+      "merge_ms": 0.3171,
+      "timsort_ms": 0.065
+    },
+    {
+      "n": 1000,
+      "insertion_ms": 8.8348,
+      "quick_ms": 0.6289,
+      "merge_ms": 0.6954,
+      "timsort_ms": 0.1462
+    },
+    {
+      "n": 2000,
+      "insertion_ms": 36.3214,
+      "quick_ms": 1.3895,
+      "merge_ms": 1.4312,
+      "timsort_ms": 0.3192
+    },
+    {
+      "n": 3500,
+      "insertion_ms": 114.2559,
+      "quick_ms": 2.5552,
+      "merge_ms": 3.0148,
+      "timsort_ms": 0.6477
+    }
+  ],
+  "knapsack": {
+    "vary_n": [
+      {
+        "n": 25,
+        "capacity": 200,
+        "dp_2d_ms": 0.1418,
+        "dp_1d_ms": 0.0957
+      },
+      {
+        "n": 50,
+        "capacity": 200,
+        "dp_2d_ms": 0.2587,
+        "dp_1d_ms": 0.212
+      },
+      {
+        "n": 100,
+        "capacity": 200,
+        "dp_2d_ms": 0.53,
+        "dp_1d_ms": 0.4086
+      },
+      {
+        "n": 200,
+        "capacity": 200,
+        "dp_2d_ms": 1.0652,
+        "dp_1d_ms": 0.8213
+      },
+      {
+        "n": 400,
+        "capacity": 200,
+        "dp_2d_ms": 2.1426,
+        "dp_1d_ms": 1.5416
+      }
+    ],
+    "vary_w": [
+      {
+        "n": 100,
+        "capacity": 50,
+        "dp_2d_ms": 0.1431,
+        "dp_1d_ms": 0.0897
+      },
+      {
+        "n": 100,
+        "capacity": 100,
+        "dp_2d_ms": 0.2802,
+        "dp_1d_ms": 0.1953
+      },
+      {
+        "n": 100,
+        "capacity": 250,
+        "dp_2d_ms": 0.6638,
+        "dp_1d_ms": 0.5156
+      },
+      {
+        "n": 100,
+        "capacity": 500,
+        "dp_2d_ms": 1.458,
+        "dp_1d_ms": 1.2283
+      },
+      {
+        "n": 100,
+        "capacity": 1000,
+        "dp_2d_ms": 3.2834,
+        "dp_1d_ms": 2.7176
+      }
+    ]
+  },
+  "routing": {
+    "graph_scaling": [
+      {
+        "nodes": 10,
+        "edges": 9,
+        "stops": 9,
+        "dijkstra_apsp_ms": 0.0485,
+        "nn_tsp_ms": 0.0049,
+        "two_opt_ms": 0.0039
+      },
+      {
+        "nodes": 25,
+        "edges": 54,
+        "stops": 15,
+        "dijkstra_apsp_ms": 0.1835,
+        "nn_tsp_ms": 0.0091,
+        "two_opt_ms": 0.0179
+      },
+      {
+        "nodes": 50,
+        "edges": 220,
+        "stops": 15,
+        "dijkstra_apsp_ms": 0.4396,
+        "nn_tsp_ms": 0.0086,
+        "two_opt_ms": 0.0172
+      },
+      {
+        "nodes": 100,
+        "edges": 891,
+        "stops": 15,
+        "dijkstra_apsp_ms": 1.2015,
+        "nn_tsp_ms": 0.0095,
+        "two_opt_ms": 0.0329
+      },
+      {
+        "nodes": 200,
+        "edges": 3582,
+        "stops": 15,
+        "dijkstra_apsp_ms": 3.8242,
+        "nn_tsp_ms": 0.0086,
+        "two_opt_ms": 0.0235
+      },
+      {
+        "nodes": 350,
+        "edges": 10993,
+        "stops": 15,
+        "dijkstra_apsp_ms": 10.7362,
+        "nn_tsp_ms": 0.0088,
+        "two_opt_ms": 0.032
+      }
+    ],
+    "tsp_quality": [
+      {
+        "stops": 4,
+        "nn_dist": 42.3,
+        "two_opt_dist": 42.3,
+        "exact_dist": 42.3,
+        "nn_ratio": 1.0,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.0028,
+        "two_opt_ms": 0.0015,
+        "exact_ms": 0.0195
+      },
+      {
+        "stops": 6,
+        "nn_dist": 58.08,
+        "two_opt_dist": 55.99,
+        "exact_dist": 55.99,
+        "nn_ratio": 1.0373,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.0035,
+        "two_opt_ms": 0.004,
+        "exact_ms": 0.0797
+      },
+      {
+        "stops": 8,
+        "nn_dist": 81.66,
+        "two_opt_dist": 74.45,
+        "exact_dist": 74.45,
+        "nn_ratio": 1.0968,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.0042,
+        "two_opt_ms": 0.0068,
+        "exact_ms": 0.5074
+      },
+      {
+        "stops": 10,
+        "nn_dist": 89.2,
+        "two_opt_dist": 86.61,
+        "exact_dist": 86.61,
+        "nn_ratio": 1.0299,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.0054,
+        "two_opt_ms": 0.0082,
+        "exact_ms": 3.1365
+      },
+      {
+        "stops": 12,
+        "nn_dist": 95.21,
+        "two_opt_dist": 91.7,
+        "exact_dist": 90.64,
+        "nn_ratio": 1.0504,
+        "two_opt_ratio": 1.0117,
+        "nn_ms": 0.0073,
+        "two_opt_ms": 0.0121,
+        "exact_ms": 16.8131
+      }
+    ]
+  },
+  "pipeline_stages": [
+    {
+      "label": "Small\n(7N, 8P, W=20)",
+      "name": "Gurugram Small Sample (Hand-Traceable)",
+      "nodes": 7,
+      "parcels": 8,
+      "capacity": 20,
+      "sorting_ms": 0.0044,
+      "knapsack_dp_ms": 0.008,
+      "dijkstra_and_tsp_ms": 0.0327,
+      "total_ms": 0.0473
+    },
+    {
+      "label": "Medium\n(12N, 18P, W=45)",
+      "name": "Gurugram NCR Medium City",
+      "nodes": 12,
+      "parcels": 18,
+      "capacity": 45,
+      "sorting_ms": 0.0072,
+      "knapsack_dp_ms": 0.0243,
+      "dijkstra_and_tsp_ms": 0.0624,
+      "total_ms": 0.0945
+    },
+    {
+      "label": "Large\n(60N, 200P, W=150)",
+      "name": "Large City Stress Dataset (60 Nodes, 200 Parcels)",
+      "nodes": 60,
+      "parcels": 200,
+      "capacity": 150,
+      "sorting_ms": 0.1108,
+      "knapsack_dp_ms": 0.8046,
+      "dijkstra_and_tsp_ms": 1.6072,
+      "total_ms": 2.524
+    },
+    {
+      "label": "X-Large\n(150N, 500P, W=300)",
+      "name": "Synthetic_150N_500P",
+      "nodes": 150,
+      "parcels": 500,
+      "capacity": 300,
+      "sorting_ms": 0.3153,
+      "knapsack_dp_ms": 4.2751,
+      "dijkstra_and_tsp_ms": 11.8561,
+      "total_ms": 16.4501
+    }
+  ]
+}

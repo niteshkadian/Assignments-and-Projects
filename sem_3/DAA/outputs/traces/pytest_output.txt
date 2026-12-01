@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /Users/nitesh/Developer/Uni/Assignments/DAA/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nitesh/Developer/Uni/Assignments/DAA
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 13 items
+
+tests/test_planner.py::test_sorting_correctness_and_edge_cases[merge] PASSED [  7%]
+tests/test_planner.py::test_sorting_correctness_and_edge_cases[quick] PASSED [ 15%]
+tests/test_planner.py::test_sorting_correctness_and_edge_cases[insertion] PASSED [ 23%]
+tests/test_planner.py::test_sorting_correctness_and_edge_cases[timsort] PASSED [ 30%]
+tests/test_planner.py::test_merge_and_insertion_sort_stability PASSED    [ 38%]
+tests/test_planner.py::test_knapsack_edge_cases PASSED                   [ 46%]
+tests/test_planner.py::test_knapsack_matches_bruteforce_randomized PASSED [ 53%]
+tests/test_planner.py::test_dijkstra_shortest_paths_and_unreachable PASSED [ 61%]
+tests/test_planner.py::test_tsp_nearest_neighbor_and_two_opt PASSED      [ 69%]
+tests/test_planner.py::test_end_to_end_scenarios[datasets/small_sample.json] PASSED [ 76%]
+tests/test_planner.py::test_end_to_end_scenarios[datasets/medium_city.json] PASSED [ 84%]
+tests/test_planner.py::test_end_to_end_scenarios[datasets/large_stress.json] PASSED [ 92%]
+tests/test_planner.py::test_synthetic_scenario_runs_cleanly PASSED       [100%]
+
+============================== 13 passed in 0.01s ==============================

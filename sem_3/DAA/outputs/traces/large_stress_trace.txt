@@ -1,0 +1,477 @@
+==============================================================================
+MINI-COURIER PLANNER — INTEGRATED DAA EXECUTION TRACE
+Dataset: Large City Stress Dataset (60 Nodes, 200 Parcels) | Depot: Hub_Depot | Truck Capacity: 150 kg
+Sort Algorithm: merge | TSP Mode: nearest_neighbor_2opt
+==============================================================================
+
+--- Phase 2A: Sorted Parcels (Urgency & Deadline) (200 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P127   Zone_052            1       1h       6      98 Generated parcel #127
+P082   Zone_032            1       1h       8      81 Generated parcel #82
+P034   Zone_006            1       2h       6     115 Generated parcel #34
+P025   Zone_014            1       2h       7     106 Generated parcel #25
+P004   Zone_023            1       2h       3      90 Generated parcel #4
+P098   Zone_004            1       3h      14     101 Generated parcel #98
+P076   Zone_044            1       3h      14      91 Generated parcel #76
+P117   Zone_032            1       4h       6      84 Generated parcel #117
+P088   Zone_008            1       5h       7     109 Generated parcel #88
+P032   Zone_014            1       6h       7     102 Generated parcel #32
+P196   Zone_059            1       6h       1      92 Generated parcel #196
+P055   Zone_018            1       6h       4      87 Generated parcel #55
+P144   Zone_016            1       6h      10      84 Generated parcel #144
+P198   Zone_028            1       7h      11      76 Generated parcel #198
+P119   Zone_032            1       8h       4     108 Generated parcel #119
+P184   Zone_052            1       8h       8     103 Generated parcel #184
+P067   Zone_034            1       9h       1      88 Generated parcel #67
+P126   Zone_016            1      10h       2      98 Generated parcel #126
+P036   Zone_027            1      11h      12      88 Generated parcel #36
+P016   Zone_044            1      13h      11     120 Generated parcel #16
+P056   Zone_031            1      13h       2      81 Generated parcel #56
+P159   Zone_031            1      13h       5      75 Generated parcel #159
+P007   Zone_017            1      14h       2     114 Generated parcel #7
+P044   Zone_020            1      14h      10     110 Generated parcel #44
+P108   Zone_057            1      14h      15      98 Generated parcel #108
+P006   Zone_010            1      14h       6      91 Generated parcel #6
+P154   Zone_052            1      15h      10     109 Generated parcel #154
+P151   Zone_028            1      16h      12     117 Generated parcel #151
+P178   Zone_039            1      16h       4      98 Generated parcel #178
+P101   Zone_038            1      16h      14      93 Generated parcel #101
+P183   Zone_023            1      17h       6      91 Generated parcel #183
+P062   Zone_038            1      18h      12     106 Generated parcel #62
+P133   Zone_037            1      18h       6     103 Generated parcel #133
+P199   Zone_048            1      19h       1     112 Generated parcel #199
+P145   Zone_035            1      19h       2     108 Generated parcel #145
+P175   Zone_006            1      19h       5      87 Generated parcel #175
+P195   Zone_040            1      19h      12      81 Generated parcel #195
+P081   Zone_049            1      20h      11     117 Generated parcel #81
+P104   Zone_029            1      20h       8      94 Generated parcel #104
+P168   Zone_054            1      20h       8      86 Generated parcel #168
+P120   Zone_039            1      21h       4      85 Generated parcel #120
+P001   Zone_048            1      22h       4     108 Generated parcel #1
+P188   Zone_052            1      23h       9     117 Generated parcel #188
+P049   Zone_005            1      23h      13     101 Generated parcel #49
+P002   Zone_013            2       2h       3      90 Generated parcel #2
+P013   Zone_013            2       3h       3      66 Generated parcel #13
+P169   Zone_050            2       4h      11     106 Generated parcel #169
+P022   Zone_019            2       4h      10      91 Generated parcel #22
+P091   Zone_001            2       4h      14      87 Generated parcel #91
+P128   Zone_011            2       6h       9      88 Generated parcel #128
+P069   Zone_048            2       6h       3      72 Generated parcel #69
+P172   Zone_039            2       6h       9      63 Generated parcel #172
+P134   Zone_047            2       7h       5      99 Generated parcel #134
+P093   Zone_013            2       7h      12      95 Generated parcel #93
+P123   Zone_043            2       7h       2      87 Generated parcel #123
+P005   Zone_024            2       7h      12      68 Generated parcel #5
+P054   Zone_016            2       8h       4      83 Generated parcel #54
+P079   Zone_053            2       9h      14      97 Generated parcel #79
+P024   Zone_023            2      10h       5      72 Generated parcel #24
+P141   Zone_018            2      11h      11      92 Generated parcel #141
+P194   Zone_023            2      12h       8     100 Generated parcel #194
+P021   Zone_018            2      12h      13      77 Generated parcel #21
+P135   Zone_025            2      13h       7      95 Generated parcel #135
+P028   Zone_037            2      15h      10     104 Generated parcel #28
+P077   Zone_010            2      16h      15      93 Generated parcel #77
+P042   Zone_031            2      19h       9      94 Generated parcel #42
+P115   Zone_010            2      19h      15      75 Generated parcel #115
+P149   Zone_025            2      19h      13      73 Generated parcel #149
+P041   Zone_030            2      19h       1      65 Generated parcel #41
+P029   Zone_014            2      20h       5     100 Generated parcel #29
+P100   Zone_001            2      21h       7     104 Generated parcel #100
+P080   Zone_010            2      21h       9      93 Generated parcel #80
+P072   Zone_024            2      21h       2      82 Generated parcel #72
+P185   Zone_026            2      21h       1      80 Generated parcel #185
+P197   Zone_056            2      21h       6      74 Generated parcel #197
+P030   Zone_039            2      22h      14      85 Generated parcel #30
+P161   Zone_023            2      22h       2      73 Generated parcel #161
+P103   Zone_030            2      23h      11      99 Generated parcel #103
+P179   Zone_034            2      23h       3      83 Generated parcel #179
+P078   Zone_038            2      24h      14     108 Generated parcel #78
+P068   Zone_018            2      24h       9      93 Generated parcel #68
+P164   Zone_019            2      24h       8      91 Generated parcel #164
+P146   Zone_035            2      24h      15      89 Generated parcel #146
+P060   Zone_024            3       1h       6      83 Generated parcel #60
+P139   Zone_033            3       2h       3      63 Generated parcel #139
+P150   Zone_035            3       3h       6      96 Generated parcel #150
+P096   Zone_028            3       3h      11      90 Generated parcel #96
+P090   Zone_024            3       3h       3      73 Generated parcel #90
+P112   Zone_033            3       3h      15      72 Generated parcel #112
+P023   Zone_026            3       4h       3      56 Generated parcel #23
+P019   Zone_045            3       5h       3      96 Generated parcel #19
+P075   Zone_058            3       5h      12      89 Generated parcel #75
+P158   Zone_053            3       5h       7      52 Generated parcel #158
+P165   Zone_006            3       6h       1      72 Generated parcel #165
+P087   Zone_008            3       6h      10      72 Generated parcel #87
+P153   Zone_007            3       7h       2      67 Generated parcel #153
+P014   Zone_008            3       8h       7      89 Generated parcel #14
+P084   Zone_058            3       8h       6      81 Generated parcel #84
+P143   Zone_020            3       8h       7      77 Generated parcel #143
+P116   Zone_018            3       9h      10      93 Generated parcel #116
+P170   Zone_031            3       9h       9      65 Generated parcel #170
+P192   Zone_054            3      10h       3      60 Generated parcel #192
+P050   Zone_002            3      10h      15      51 Generated parcel #50
+P131   Zone_004            3      11h       4      52 Generated parcel #131
+P052   Zone_017            3      13h       7      90 Generated parcel #52
+P167   Zone_042            3      13h       1      61 Generated parcel #167
+P136   Zone_042            3      14h       8      90 Generated parcel #136
+P037   Zone_010            3      14h      13      78 Generated parcel #37
+P058   Zone_005            3      15h       9      82 Generated parcel #58
+P095   Zone_027            3      15h      13      72 Generated parcel #95
+P132   Zone_035            3      16h       7      86 Generated parcel #132
+P152   Zone_019            3      16h       8      81 Generated parcel #152
+P110   Zone_005            3      17h      15      89 Generated parcel #110
+P191   Zone_034            3      18h       7      92 Generated parcel #191
+P118   Zone_013            3      18h       3      76 Generated parcel #118
+P089   Zone_021            3      19h       4      82 Generated parcel #89
+P010   Zone_017            3      20h       3      69 Generated parcel #10
+P122   Zone_027            3      20h       8      67 Generated parcel #122
+P064   Zone_055            3      20h       9      57 Generated parcel #64
+P051   Zone_020            3      21h       9      85 Generated parcel #51
+P092   Zone_008            3      21h       6      62 Generated parcel #92
+P074   Zone_054            3      22h       9      85 Generated parcel #74
+P190   Zone_004            3      23h      12      59 Generated parcel #190
+P083   Zone_028            3      23h      15      51 Generated parcel #83
+P012   Zone_044            3      24h       1      84 Generated parcel #12
+P125   Zone_052            3      24h      15      51 Generated parcel #125
+P147   Zone_037            4       4h       4      58 Generated parcel #147
+P047   Zone_022            4       6h       8      68 Generated parcel #47
+P177   Zone_035            4       6h      15      54 Generated parcel #177
+P130   Zone_058            4       6h       3      39 Generated parcel #130
+P018   Zone_003            4       8h       2      77 Generated parcel #18
+P026   Zone_003            4       8h       3      58 Generated parcel #26
+P073   Zone_011            4       8h       2      57 Generated parcel #73
+P015   Zone_025            4       8h       8      53 Generated parcel #15
+P180   Zone_055            4       9h      10      63 Generated parcel #180
+P200   Zone_053            4      10h      13      63 Generated parcel #200
+P107   Zone_032            4      10h       8      55 Generated parcel #107
+P129   Zone_022            4      11h       9      70 Generated parcel #129
+P086   Zone_049            4      11h       7      69 Generated parcel #86
+P111   Zone_005            4      12h      12      67 Generated parcel #111
+P020   Zone_059            4      15h       4      63 Generated parcel #20
+P085   Zone_009            4      16h       3      66 Generated parcel #85
+P031   Zone_023            4      16h       7      64 Generated parcel #31
+P035   Zone_012            4      16h       4      57 Generated parcel #35
+P156   Zone_004            4      16h       1      44 Generated parcel #156
+P099   Zone_058            4      17h       3      75 Generated parcel #99
+P097   Zone_038            4      19h       7      84 Generated parcel #97
+P137   Zone_030            4      19h      14      53 Generated parcel #137
+P166   Zone_004            4      20h      10      77 Generated parcel #166
+P106   Zone_034            4      20h       3      62 Generated parcel #106
+P045   Zone_044            4      20h      13      61 Generated parcel #45
+P182   Zone_007            4      20h       7      43 Generated parcel #182
+P053   Zone_040            4      23h       1      76 Generated parcel #53
+P148   Zone_024            4      23h       7      68 Generated parcel #148
+P040   Zone_048            4      24h      12      55 Generated parcel #40
+P176   Zone_049            5       1h      12      56 Generated parcel #176
+P003   Zone_023            5       1h       3      53 Generated parcel #3
+P017   Zone_008            5       1h       2      51 Generated parcel #17
+P114   Zone_055            5       1h      10      48 Generated parcel #114
+P163   Zone_057            5       1h      10      40 Generated parcel #163
+P160   Zone_015            5       2h       8      63 Generated parcel #160
+P070   Zone_005            5       4h      15      48 Generated parcel #70
+P057   Zone_024            5       4h      13      38 Generated parcel #57
+P142   Zone_045            5       4h      10      32 Generated parcel #142
+P102   Zone_012            5       5h       2      68 Generated parcel #102
+P171   Zone_027            5       5h       1      43 Generated parcel #171
+P105   Zone_041            5       5h      11      34 Generated parcel #105
+P138   Zone_030            5       6h      13      51 Generated parcel #138
+P173   Zone_005            5       7h       2      59 Generated parcel #173
+P027   Zone_041            5       7h       8      54 Generated parcel #27
+P046   Zone_059            5       7h       6      27 Generated parcel #46
+P039   Zone_050            5       8h       8      65 Generated parcel #39
+P063   Zone_045            5       8h      14      41 Generated parcel #63
+P061   Zone_015            5       9h       5      35 Generated parcel #61
+P033   Zone_042            5      10h      10      72 Generated parcel #33
+P155   Zone_052            5      10h      10      57 Generated parcel #155
+P065   Zone_046            5      10h      15      47 Generated parcel #65
+P140   Zone_027            5      10h       2      27 Generated parcel #140
+P043   Zone_013            5      10h       9      27 Generated parcel #43
+P011   Zone_010            5      12h      11      63 Generated parcel #11
+P113   Zone_014            5      12h      11      57 Generated parcel #113
+P038   Zone_009            5      13h       4      70 Generated parcel #38
+P174   Zone_011            5      13h       8      40 Generated parcel #174
+P162   Zone_036            5      14h       5      59 Generated parcel #162
+P066   Zone_043            5      14h      11      47 Generated parcel #66
+P181   Zone_042            5      15h      12      63 Generated parcel #181
+P121   Zone_028            5      17h       6      69 Generated parcel #121
+P008   Zone_014            5      17h       5      48 Generated parcel #8
+P186   Zone_043            5      17h      14      38 Generated parcel #186
+P009   Zone_046            5      18h       7      28 Generated parcel #9
+P157   Zone_047            5      19h       4      63 Generated parcel #157
+P109   Zone_021            5      19h      13      41 Generated parcel #109
+P124   Zone_010            5      19h       9      34 Generated parcel #124
+P059   Zone_033            5      21h       9      70 Generated parcel #59
+P094   Zone_036            5      22h      12      59 Generated parcel #94
+P187   Zone_049            5      22h       1      32 Generated parcel #187
+P048   Zone_025            5      22h       9      27 Generated parcel #48
+P071   Zone_050            5      23h       4      49 Generated parcel #71
+P193   Zone_049            5      24h       4      67 Generated parcel #193
+P189   Zone_049            5      24h      12      62 Generated parcel #189
+
+--- Phase 2B: Optimal Packed Parcels (0/1 Knapsack DP) (55 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P127   Zone_052            1       1h       6      98 Generated parcel #127
+P034   Zone_006            1       2h       6     115 Generated parcel #34
+P004   Zone_023            1       2h       3      90 Generated parcel #4
+P196   Zone_059            1       6h       1      92 Generated parcel #196
+P055   Zone_018            1       6h       4      87 Generated parcel #55
+P119   Zone_032            1       8h       4     108 Generated parcel #119
+P067   Zone_034            1       9h       1      88 Generated parcel #67
+P126   Zone_016            1      10h       2      98 Generated parcel #126
+P056   Zone_031            1      13h       2      81 Generated parcel #56
+P007   Zone_017            1      14h       2     114 Generated parcel #7
+P178   Zone_039            1      16h       4      98 Generated parcel #178
+P133   Zone_037            1      18h       6     103 Generated parcel #133
+P199   Zone_048            1      19h       1     112 Generated parcel #199
+P145   Zone_035            1      19h       2     108 Generated parcel #145
+P175   Zone_006            1      19h       5      87 Generated parcel #175
+P120   Zone_039            1      21h       4      85 Generated parcel #120
+P001   Zone_048            1      22h       4     108 Generated parcel #1
+P002   Zone_013            2       2h       3      90 Generated parcel #2
+P013   Zone_013            2       3h       3      66 Generated parcel #13
+P069   Zone_048            2       6h       3      72 Generated parcel #69
+P134   Zone_047            2       7h       5      99 Generated parcel #134
+P123   Zone_043            2       7h       2      87 Generated parcel #123
+P054   Zone_016            2       8h       4      83 Generated parcel #54
+P041   Zone_030            2      19h       1      65 Generated parcel #41
+P029   Zone_014            2      20h       5     100 Generated parcel #29
+P072   Zone_024            2      21h       2      82 Generated parcel #72
+P185   Zone_026            2      21h       1      80 Generated parcel #185
+P161   Zone_023            2      22h       2      73 Generated parcel #161
+P179   Zone_034            2      23h       3      83 Generated parcel #179
+P139   Zone_033            3       2h       3      63 Generated parcel #139
+P090   Zone_024            3       3h       3      73 Generated parcel #90
+P023   Zone_026            3       4h       3      56 Generated parcel #23
+P019   Zone_045            3       5h       3      96 Generated parcel #19
+P165   Zone_006            3       6h       1      72 Generated parcel #165
+P153   Zone_007            3       7h       2      67 Generated parcel #153
+P192   Zone_054            3      10h       3      60 Generated parcel #192
+P167   Zone_042            3      13h       1      61 Generated parcel #167
+P118   Zone_013            3      18h       3      76 Generated parcel #118
+P089   Zone_021            3      19h       4      82 Generated parcel #89
+P010   Zone_017            3      20h       3      69 Generated parcel #10
+P012   Zone_044            3      24h       1      84 Generated parcel #12
+P018   Zone_003            4       8h       2      77 Generated parcel #18
+P026   Zone_003            4       8h       3      58 Generated parcel #26
+P073   Zone_011            4       8h       2      57 Generated parcel #73
+P085   Zone_009            4      16h       3      66 Generated parcel #85
+P156   Zone_004            4      16h       1      44 Generated parcel #156
+P099   Zone_058            4      17h       3      75 Generated parcel #99
+P106   Zone_034            4      20h       3      62 Generated parcel #106
+P053   Zone_040            4      23h       1      76 Generated parcel #53
+P003   Zone_023            5       1h       3      53 Generated parcel #3
+P017   Zone_008            5       1h       2      51 Generated parcel #17
+P102   Zone_012            5       5h       2      68 Generated parcel #102
+P171   Zone_027            5       5h       1      43 Generated parcel #171
+P173   Zone_005            5       7h       2      59 Generated parcel #173
+P187   Zone_049            5      22h       1      32 Generated parcel #187
+
+--- Deferred Parcels (Next Trip) (145 parcels) ---
+ID     Destination      Prio Deadline  Wt(kg)   Value Description
+-----------------------------------------------------------------
+P082   Zone_032            1       1h       8      81 Generated parcel #82
+P025   Zone_014            1       2h       7     106 Generated parcel #25
+P098   Zone_004            1       3h      14     101 Generated parcel #98
+P076   Zone_044            1       3h      14      91 Generated parcel #76
+P117   Zone_032            1       4h       6      84 Generated parcel #117
+P088   Zone_008            1       5h       7     109 Generated parcel #88
+P032   Zone_014            1       6h       7     102 Generated parcel #32
+P144   Zone_016            1       6h      10      84 Generated parcel #144
+P198   Zone_028            1       7h      11      76 Generated parcel #198
+P184   Zone_052            1       8h       8     103 Generated parcel #184
+P036   Zone_027            1      11h      12      88 Generated parcel #36
+P016   Zone_044            1      13h      11     120 Generated parcel #16
+P159   Zone_031            1      13h       5      75 Generated parcel #159
+P044   Zone_020            1      14h      10     110 Generated parcel #44
+P108   Zone_057            1      14h      15      98 Generated parcel #108
+P006   Zone_010            1      14h       6      91 Generated parcel #6
+P154   Zone_052            1      15h      10     109 Generated parcel #154
+P151   Zone_028            1      16h      12     117 Generated parcel #151
+P101   Zone_038            1      16h      14      93 Generated parcel #101
+P183   Zone_023            1      17h       6      91 Generated parcel #183
+P062   Zone_038            1      18h      12     106 Generated parcel #62
+P195   Zone_040            1      19h      12      81 Generated parcel #195
+P081   Zone_049            1      20h      11     117 Generated parcel #81
+P104   Zone_029            1      20h       8      94 Generated parcel #104
+P168   Zone_054            1      20h       8      86 Generated parcel #168
+P188   Zone_052            1      23h       9     117 Generated parcel #188
+P049   Zone_005            1      23h      13     101 Generated parcel #49
+P169   Zone_050            2       4h      11     106 Generated parcel #169
+P022   Zone_019            2       4h      10      91 Generated parcel #22
+P091   Zone_001            2       4h      14      87 Generated parcel #91
+P128   Zone_011            2       6h       9      88 Generated parcel #128
+P172   Zone_039            2       6h       9      63 Generated parcel #172
+P093   Zone_013            2       7h      12      95 Generated parcel #93
+P005   Zone_024            2       7h      12      68 Generated parcel #5
+P079   Zone_053            2       9h      14      97 Generated parcel #79
+P024   Zone_023            2      10h       5      72 Generated parcel #24
+P141   Zone_018            2      11h      11      92 Generated parcel #141
+P194   Zone_023            2      12h       8     100 Generated parcel #194
+P021   Zone_018            2      12h      13      77 Generated parcel #21
+P135   Zone_025            2      13h       7      95 Generated parcel #135
+P028   Zone_037            2      15h      10     104 Generated parcel #28
+P077   Zone_010            2      16h      15      93 Generated parcel #77
+P042   Zone_031            2      19h       9      94 Generated parcel #42
+P115   Zone_010            2      19h      15      75 Generated parcel #115
+P149   Zone_025            2      19h      13      73 Generated parcel #149
+P100   Zone_001            2      21h       7     104 Generated parcel #100
+P080   Zone_010            2      21h       9      93 Generated parcel #80
+P197   Zone_056            2      21h       6      74 Generated parcel #197
+P030   Zone_039            2      22h      14      85 Generated parcel #30
+P103   Zone_030            2      23h      11      99 Generated parcel #103
+P078   Zone_038            2      24h      14     108 Generated parcel #78
+P068   Zone_018            2      24h       9      93 Generated parcel #68
+P164   Zone_019            2      24h       8      91 Generated parcel #164
+P146   Zone_035            2      24h      15      89 Generated parcel #146
+P060   Zone_024            3       1h       6      83 Generated parcel #60
+P150   Zone_035            3       3h       6      96 Generated parcel #150
+P096   Zone_028            3       3h      11      90 Generated parcel #96
+P112   Zone_033            3       3h      15      72 Generated parcel #112
+P075   Zone_058            3       5h      12      89 Generated parcel #75
+P158   Zone_053            3       5h       7      52 Generated parcel #158
+P087   Zone_008            3       6h      10      72 Generated parcel #87
+P014   Zone_008            3       8h       7      89 Generated parcel #14
+P084   Zone_058            3       8h       6      81 Generated parcel #84
+P143   Zone_020            3       8h       7      77 Generated parcel #143
+P116   Zone_018            3       9h      10      93 Generated parcel #116
+P170   Zone_031            3       9h       9      65 Generated parcel #170
+P050   Zone_002            3      10h      15      51 Generated parcel #50
+P131   Zone_004            3      11h       4      52 Generated parcel #131
+P052   Zone_017            3      13h       7      90 Generated parcel #52
+P136   Zone_042            3      14h       8      90 Generated parcel #136
+P037   Zone_010            3      14h      13      78 Generated parcel #37
+P058   Zone_005            3      15h       9      82 Generated parcel #58
+P095   Zone_027            3      15h      13      72 Generated parcel #95
+P132   Zone_035            3      16h       7      86 Generated parcel #132
+P152   Zone_019            3      16h       8      81 Generated parcel #152
+P110   Zone_005            3      17h      15      89 Generated parcel #110
+P191   Zone_034            3      18h       7      92 Generated parcel #191
+P122   Zone_027            3      20h       8      67 Generated parcel #122
+P064   Zone_055            3      20h       9      57 Generated parcel #64
+P051   Zone_020            3      21h       9      85 Generated parcel #51
+P092   Zone_008            3      21h       6      62 Generated parcel #92
+P074   Zone_054            3      22h       9      85 Generated parcel #74
+P190   Zone_004            3      23h      12      59 Generated parcel #190
+P083   Zone_028            3      23h      15      51 Generated parcel #83
+P125   Zone_052            3      24h      15      51 Generated parcel #125
+P147   Zone_037            4       4h       4      58 Generated parcel #147
+P047   Zone_022            4       6h       8      68 Generated parcel #47
+P177   Zone_035            4       6h      15      54 Generated parcel #177
+P130   Zone_058            4       6h       3      39 Generated parcel #130
+P015   Zone_025            4       8h       8      53 Generated parcel #15
+P180   Zone_055            4       9h      10      63 Generated parcel #180
+P200   Zone_053            4      10h      13      63 Generated parcel #200
+P107   Zone_032            4      10h       8      55 Generated parcel #107
+P129   Zone_022            4      11h       9      70 Generated parcel #129
+P086   Zone_049            4      11h       7      69 Generated parcel #86
+P111   Zone_005            4      12h      12      67 Generated parcel #111
+P020   Zone_059            4      15h       4      63 Generated parcel #20
+P031   Zone_023            4      16h       7      64 Generated parcel #31
+P035   Zone_012            4      16h       4      57 Generated parcel #35
+P097   Zone_038            4      19h       7      84 Generated parcel #97
+P137   Zone_030            4      19h      14      53 Generated parcel #137
+P166   Zone_004            4      20h      10      77 Generated parcel #166
+P045   Zone_044            4      20h      13      61 Generated parcel #45
+P182   Zone_007            4      20h       7      43 Generated parcel #182
+P148   Zone_024            4      23h       7      68 Generated parcel #148
+P040   Zone_048            4      24h      12      55 Generated parcel #40
+P176   Zone_049            5       1h      12      56 Generated parcel #176
+P114   Zone_055            5       1h      10      48 Generated parcel #114
+P163   Zone_057            5       1h      10      40 Generated parcel #163
+P160   Zone_015            5       2h       8      63 Generated parcel #160
+P070   Zone_005            5       4h      15      48 Generated parcel #70
+P057   Zone_024            5       4h      13      38 Generated parcel #57
+P142   Zone_045            5       4h      10      32 Generated parcel #142
+P105   Zone_041            5       5h      11      34 Generated parcel #105
+P138   Zone_030            5       6h      13      51 Generated parcel #138
+P027   Zone_041            5       7h       8      54 Generated parcel #27
+P046   Zone_059            5       7h       6      27 Generated parcel #46
+P039   Zone_050            5       8h       8      65 Generated parcel #39
+P063   Zone_045            5       8h      14      41 Generated parcel #63
+P061   Zone_015            5       9h       5      35 Generated parcel #61
+P033   Zone_042            5      10h      10      72 Generated parcel #33
+P155   Zone_052            5      10h      10      57 Generated parcel #155
+P065   Zone_046            5      10h      15      47 Generated parcel #65
+P140   Zone_027            5      10h       2      27 Generated parcel #140
+P043   Zone_013            5      10h       9      27 Generated parcel #43
+P011   Zone_010            5      12h      11      63 Generated parcel #11
+P113   Zone_014            5      12h      11      57 Generated parcel #113
+P038   Zone_009            5      13h       4      70 Generated parcel #38
+P174   Zone_011            5      13h       8      40 Generated parcel #174
+P162   Zone_036            5      14h       5      59 Generated parcel #162
+P066   Zone_043            5      14h      11      47 Generated parcel #66
+P181   Zone_042            5      15h      12      63 Generated parcel #181
+P121   Zone_028            5      17h       6      69 Generated parcel #121
+P008   Zone_014            5      17h       5      48 Generated parcel #8
+P186   Zone_043            5      17h      14      38 Generated parcel #186
+P009   Zone_046            5      18h       7      28 Generated parcel #9
+P157   Zone_047            5      19h       4      63 Generated parcel #157
+P109   Zone_021            5      19h      13      41 Generated parcel #109
+P124   Zone_010            5      19h       9      34 Generated parcel #124
+P059   Zone_033            5      21h       9      70 Generated parcel #59
+P094   Zone_036            5      22h      12      59 Generated parcel #94
+P048   Zone_025            5      22h       9      27 Generated parcel #48
+P071   Zone_050            5      23h       4      49 Generated parcel #71
+P193   Zone_049            5      24h       4      67 Generated parcel #193
+P189   Zone_049            5      24h      12      62 Generated parcel #189
+
+Packing Summary: Weight = 150/150 kg (100.00% utilized) | Total Value = 4332
+
+--- Phase 3A: Dijkstra Shortest-Path Distance Matrix (km) ---
+  [Matrix size 40x40 computed via 40 Dijkstra runs]
+
+--- Phase 3B: Ordered Delivery Route (Nearest-Neighbor TSP) ---
+Stop Sequence      : Hub_Depot -> Zone_026 -> Zone_007 -> Zone_049 -> Zone_037 -> Zone_040 -> Zone_012 -> Zone_035 -> Zone_005 -> Zone_047 -> Zone_045 -> Zone_013 -> Zone_052 -> Zone_039 -> Zone_018 -> Zone_023 -> Zone_033 -> Zone_043 -> Zone_006 -> Zone_034 -> Zone_021 -> Zone_024 -> Zone_031 -> Zone_044 -> Zone_030 -> Zone_008 -> Zone_017 -> Zone_009 -> Zone_003 -> Zone_016 -> Zone_032 -> Zone_004 -> Zone_048 -> Zone_011 -> Zone_059 -> Zone_058 -> Zone_054 -> Zone_042 -> Zone_014 -> Zone_027 -> Hub_Depot
+Full Road Traversal: Hub_Depot -> Zone_026 -> Hub_Depot -> Zone_007 -> Zone_049 -> Zone_037 -> Zone_040 -> Zone_012 -> Zone_005 -> Zone_035 -> Zone_005 -> Zone_047 -> Zone_005 -> Zone_045 -> Zone_002 -> Zone_013 -> Zone_052 -> Zone_039 -> Zone_018 -> Zone_022 -> Zone_023 -> Zone_033 -> Zone_043 -> Zone_006 -> Zone_034 -> Zone_021 -> Zone_024 -> Zone_031 -> Zone_044 -> Zone_030 -> Zone_008 -> Zone_017 -> Zone_009 -> Zone_017 -> Zone_003 -> Zone_016 -> Zone_032 -> Zone_004 -> Zone_032 -> Zone_048 -> Zone_011 -> Zone_059 -> Zone_044 -> Zone_058 -> Zone_015 -> Zone_054 -> Zone_042 -> Zone_014 -> Zone_027 -> Hub_Depot
+
+Leg-by-Leg Breakdown:
+  Leg 01: Hub_Depot -> Zone_026 | 3.23 km | Path: Hub_Depot -> Zone_026
+  Leg 02: Zone_026 -> Zone_007 | 7.84 km | Path: Zone_026 -> Hub_Depot -> Zone_007
+  Leg 03: Zone_007 -> Zone_049 | 8.65 km | Path: Zone_007 -> Zone_049
+  Leg 04: Zone_049 -> Zone_037 | 4.95 km | Path: Zone_049 -> Zone_037
+  Leg 05: Zone_037 -> Zone_040 | 3.15 km | Path: Zone_037 -> Zone_040
+  Leg 06: Zone_040 -> Zone_012 | 3.34 km | Path: Zone_040 -> Zone_012
+  Leg 07: Zone_012 -> Zone_035 | 10.59 km | Path: Zone_012 -> Zone_005 -> Zone_035
+  Leg 08: Zone_035 -> Zone_005 | 4.44 km | Path: Zone_035 -> Zone_005
+  Leg 09: Zone_005 -> Zone_047 | 2.55 km | Path: Zone_005 -> Zone_047
+  Leg 10: Zone_047 -> Zone_045 | 6.71 km | Path: Zone_047 -> Zone_005 -> Zone_045
+  Leg 11: Zone_045 -> Zone_013 | 5.31 km | Path: Zone_045 -> Zone_002 -> Zone_013
+  Leg 12: Zone_013 -> Zone_052 | 4.72 km | Path: Zone_013 -> Zone_052
+  Leg 13: Zone_052 -> Zone_039 | 6.05 km | Path: Zone_052 -> Zone_039
+  Leg 14: Zone_039 -> Zone_018 | 10.95 km | Path: Zone_039 -> Zone_018
+  Leg 15: Zone_018 -> Zone_023 | 8.98 km | Path: Zone_018 -> Zone_022 -> Zone_023
+  Leg 16: Zone_023 -> Zone_033 | 4.55 km | Path: Zone_023 -> Zone_033
+  Leg 17: Zone_033 -> Zone_043 | 3.57 km | Path: Zone_033 -> Zone_043
+  Leg 18: Zone_043 -> Zone_006 | 3.23 km | Path: Zone_043 -> Zone_006
+  Leg 19: Zone_006 -> Zone_034 | 5.99 km | Path: Zone_006 -> Zone_034
+  Leg 20: Zone_034 -> Zone_021 | 5.76 km | Path: Zone_034 -> Zone_021
+  Leg 21: Zone_021 -> Zone_024 | 3.35 km | Path: Zone_021 -> Zone_024
+  Leg 22: Zone_024 -> Zone_031 | 4.41 km | Path: Zone_024 -> Zone_031
+  Leg 23: Zone_031 -> Zone_044 | 4.79 km | Path: Zone_031 -> Zone_044
+  Leg 24: Zone_044 -> Zone_030 | 2.67 km | Path: Zone_044 -> Zone_030
+  Leg 25: Zone_030 -> Zone_008 | 7.02 km | Path: Zone_030 -> Zone_008
+  Leg 26: Zone_008 -> Zone_017 | 6.93 km | Path: Zone_008 -> Zone_017
+  Leg 27: Zone_017 -> Zone_009 | 2.51 km | Path: Zone_017 -> Zone_009
+  Leg 28: Zone_009 -> Zone_003 | 6.04 km | Path: Zone_009 -> Zone_017 -> Zone_003
+  Leg 29: Zone_003 -> Zone_016 | 5.16 km | Path: Zone_003 -> Zone_016
+  Leg 30: Zone_016 -> Zone_032 | 2.21 km | Path: Zone_016 -> Zone_032
+  Leg 31: Zone_032 -> Zone_004 | 2.68 km | Path: Zone_032 -> Zone_004
+  Leg 32: Zone_004 -> Zone_048 | 9.83 km | Path: Zone_004 -> Zone_032 -> Zone_048
+  Leg 33: Zone_048 -> Zone_011 | 3.39 km | Path: Zone_048 -> Zone_011
+  Leg 34: Zone_011 -> Zone_059 | 5.96 km | Path: Zone_011 -> Zone_059
+  Leg 35: Zone_059 -> Zone_058 | 8.42 km | Path: Zone_059 -> Zone_044 -> Zone_058
+  Leg 36: Zone_058 -> Zone_054 | 8.93 km | Path: Zone_058 -> Zone_015 -> Zone_054
+  Leg 37: Zone_054 -> Zone_042 | 11.69 km | Path: Zone_054 -> Zone_042
+  Leg 38: Zone_042 -> Zone_014 | 10.38 km | Path: Zone_042 -> Zone_014
+  Leg 39: Zone_014 -> Zone_027 | 4.06 km | Path: Zone_014 -> Zone_027
+  Leg 40: Zone_027 -> Hub_Depot | 4.60 km | Path: Zone_027 -> Hub_Depot
+
+Total Tour Distance: 229.59 km
+
+--- Phase 4: Execution Runtime Breakdown ---
+  Sorting (merge     ):   0.1343 ms
+  0/1 Knapsack DP     :   0.8565 ms
+  Dijkstra + TSP      :   2.6570 ms
+  Total End-to-End    :   3.6675 ms
+==============================================================================

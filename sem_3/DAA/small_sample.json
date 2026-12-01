@@ -1,0 +1,39 @@
+{
+  "name": "Gurugram Small Sample (Hand-Traceable)",
+  "depot": "Hub_Depot",
+  "capacity": 20,
+  "graph": {
+    "directed": false,
+    "nodes": [
+      {"id": "Hub_Depot", "coord": [0.0, 0.0]},
+      {"id": "Sohna_Rd", "coord": [3.0, 2.0]},
+      {"id": "Sector_14", "coord": [2.0, 6.0]},
+      {"id": "MG_Road", "coord": [6.0, 7.0]},
+      {"id": "Cyber_Hub", "coord": [9.0, 8.0]},
+      {"id": "Golf_Course", "coord": [8.0, 3.0]},
+      {"id": "Sector_56", "coord": [11.0, 1.0]}
+    ],
+    "edges": [
+      {"u": "Hub_Depot", "v": "Sohna_Rd", "weight": 4.0},
+      {"u": "Hub_Depot", "v": "Sector_14", "weight": 7.0},
+      {"u": "Sohna_Rd", "v": "Sector_14", "weight": 5.0},
+      {"u": "Sohna_Rd", "v": "Golf_Course", "weight": 6.0},
+      {"u": "Sector_14", "v": "MG_Road", "weight": 4.5},
+      {"u": "MG_Road", "v": "Cyber_Hub", "weight": 3.5},
+      {"u": "MG_Road", "v": "Golf_Course", "weight": 5.0},
+      {"u": "Cyber_Hub", "v": "Golf_Course", "weight": 6.5},
+      {"u": "Golf_Course", "v": "Sector_56", "weight": 4.0},
+      {"u": "Sohna_Rd", "v": "Sector_56", "weight": 9.5}
+    ]
+  },
+  "parcels": [
+    {"parcel_id": "P01", "destination": "Cyber_Hub", "weight": 6, "value": 95, "deadline": 2, "priority": 1, "description": "Medical Lab Kit"},
+    {"parcel_id": "P02", "destination": "Sector_14", "weight": 4, "value": 60, "deadline": 4, "priority": 2, "description": "Legal Documents"},
+    {"parcel_id": "P03", "destination": "Golf_Course", "weight": 5, "value": 75, "deadline": 3, "priority": 1, "description": "Server SSD"},
+    {"parcel_id": "P04", "destination": "MG_Road", "weight": 3, "value": 45, "deadline": 5, "priority": 3, "description": "Retail Electronics"},
+    {"parcel_id": "P05", "destination": "Sector_56", "weight": 7, "value": 85, "deadline": 6, "priority": 2, "description": "Office Printer"},
+    {"parcel_id": "P06", "destination": "Sohna_Rd", "weight": 2, "value": 35, "deadline": 2, "priority": 1, "description": "Express Pharma"},
+    {"parcel_id": "P07", "destination": "Cyber_Hub", "weight": 8, "value": 70, "deadline": 8, "priority": 4, "description": "Bulk Stationery"},
+    {"parcel_id": "P08", "destination": "Sector_14", "weight": 5, "value": 50, "deadline": 7, "priority": 3, "description": "Apparel Box"}
+  ]
+}
